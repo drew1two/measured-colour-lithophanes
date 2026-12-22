@@ -1,0 +1,92 @@
+{
+ "file": "proofD.3mf",
+ "mode": "standard",
+ "nozzle": "0.4",
+ "reads_right_way_round_from": "relief face",
+ "model_measured": true,
+ "model_basis": "cards 1a (12 Dec), 1b (13 Dec) and 1c (20 Dec 2026), 0.4 mm nozzle, Snapmaker SnapSpeed PLA cyan, magenta, yellow, white (CMYK lithophane kit), read hand-held on 21 Dec 2026 with a Pixel 7 Pro (Open Camera, raw, 1/501 s, ISO 48) over a Bambu backlight board in the printed light box with the printed mask lid, flat side down, room dark; two photos of each card and three of the empty hole; mean of the three cards; every cell fitted on, prediction error from the left-out check",
+ "pixels": [
+  96,
+  96
+ ],
+ "pixel_mm": 1.0,
+ "size_mm": [
+  96.0,
+  96.0
+ ],
+ "frame_mm": [
+  1.5,
+  2.52
+ ],
+ "outside_mm": [
+  99.0,
+  99.0
+ ],
+ "dot_mixing": false,
+ "palette_stacks": 4116,
+ "stacks_used": 214,
+ "thickest_mm": 2.04,
+ "mean_thickness_mm": 1.18,
+ "contrast_available": 2941.3,
+ "contrast_used": 306.3,
+ "darkest_tone_L": 3.86,
+ "dark_end": {
+  "stack_YMCW": [
+   2,
+   3,
+   5,
+   5
+  ],
+  "L": 3.86,
+  "T": [
+   0.00352,
+   0.00223,
+   0.00173
+  ],
+  "floor": [
+   0.00259,
+   0.00181,
+   0.00161
+  ],
+  "floor_from": "the model's stray light"
+ },
+ "dE00_mean": 5.17,
+ "pct_within_dE2": 20.0,
+ "pct_within_dE5": 49.7,
+ "black_pixels_pct": 0.0,
+ "filament_swaps": 0,
+ "head_changes_min": 19,
+ "boxes": 6603,
+ "parts": 4,
+ "triangles": 79236,
+ "slice": {
+  "returncode": 0,
+  "gcode": "..\\results\\proof\\proofD.gcode",
+  "ok": true,
+  "tool_changes": 20,
+  "tools_used": [
+   "T0",
+   "T1",
+   "T2",
+   "T3"
+  ],
+  "pauses": 0,
+  "layers": 30,
+  "max_z": 2.52,
+  "time_text": "2h 13m 7s",
+  "time_s": 7987,
+  "filament_g": [
+   1.17,
+   0.53,
+   0.44,
+   13.91
+  ],
+  "weight_g": 16.05,
+  "filament_mm": [
+   393.01,
+   178.5,
+   145.88,
+   4663.58
+  ]
+ }
+}

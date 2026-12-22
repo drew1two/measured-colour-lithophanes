@@ -1,0 +1,13 @@
+# Whole picture against the target, both averaged over squares (photo area 92 x 72 mm; 88 x 72 mm for 8 mm squares)
+# B = Snapmaker's generator (photos 221705 221950 221955 222000), C = this project's (photos 221807 221833), all IMG_20261221_*.dng in results/proof/final
+# zero level off, light of the empty hole (223841, 223845) divided out, colours against the print's own white patches; CIEDE2000 with the camera's bands taken as sRGB
+# the print is placed by the outline the reader found; no other alignment
+print,square_mm,squares,photos,dE00_mean,dE00_median,dE00_p95,dE00_mean_per_photo,lightness_print_minus_target
+B,1,6624,4,12.24,11.52,23.83,12.13 12.20 12.28 12.47,-2.2
+B,2,1656,4,11.76,10.83,22.60,11.63 11.71 11.78 12.10,-2.2
+B,4,414,4,10.74,9.48,21.52,10.75 10.78 10.84 10.94,-2.0
+B,8,99,4,9.67,8.73,18.44,9.86 9.82 9.88 9.41,-2.2
+C,1,6624,2,7.39,5.83,17.86,7.36 7.46,3.4
+C,2,1656,2,5.63,4.61,12.92,5.60 5.70,3.7
+C,4,414,2,4.82,3.86,12.73,4.78 4.88,3.6
+C,8,99,2,4.10,3.56,9.21,4.05 4.18,3.0

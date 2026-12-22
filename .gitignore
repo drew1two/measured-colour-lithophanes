@@ -1,0 +1,6 @@
+# made when the software runs; not part of the repository
+__pycache__/
+*.pyc
+software/tests/out/
+*.gcode
+*.slice.log

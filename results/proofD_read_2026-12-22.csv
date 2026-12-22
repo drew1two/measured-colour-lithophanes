@@ -1,0 +1,37 @@
+# date: 2026-12-22
+# print: proof D (this generator without dot-mixing, model_n04_2026-12-21, printed 22 Dec 2026), two hand-held photos of 22 Dec 2026 11:58; empty hole from 21 Dec 2026 22:38 (none taken with these photos)
+# photos: ../results/proof/IMG_20261222_115855.dng ../results/proof/IMG_20261222_115856.dng
+# window photos: ../results/proof/final/IMG_20261221_223841.dng ../results/proof/final/IMG_20261221_223845.dng
+# method: hand-held, one camera setting, each photo read on its own
+# exposures_s: [0.001996484, 0.001996484]
+# iso: [48.0, 48.0]
+# window exposures_s: [0.001996484, 0.001996484]
+# window iso: [48.0, 48.0]
+# photo type: raw sensor values, camera bands, no white balance, sensor orientation; black level from the file's own tag [63.92, 63.92, 63.95, 63.95]; the file's lens-shading map is used
+# zero level from: the mask band outside the card (sides used: bottom, left, right) (share of the white patch's level, taken off in sensor units)
+# notes: 
+# layout: photo_proof.png, panel 100.0 x 100.0 mm
+# reference light: hand-held; 2 photo(s) of the bare window at the same camera setting, taken to be held the same way round over the box as the print photos (light thrown back into the box by the print, and the phone's tilt, not allowed for)
+# zero level (fraction of open, from the dark surround): [0.005003, 0.005172, 0.005958]
+# outline: found automatically: the edge of the picture (the rim outside it is lit); quarter turns 0; mirrored False
+# contrast (brightest patch P16 / darkest P06, luminance): 144.6
+# colour difference from target, CIEDE2000, against the print's own white patch: mean 6.78, 95th percentile 14.26, max 15.45
+# the two white patches differ by 1.0% in luminance
+# NOTE: the window photos differ in level by 4.1%: the light or the camera setting changed between them
+patch,name,target_sR,target_sG,target_sB,T_red,T_green,T_blue,noise_red,noise_green,noise_blue,L,a,b,target_L,target_a,target_b,dE00
+P01,white,1.0,1.0,1.0,0.62219,0.60223,0.56825,0.02032,0.01795,0.01851,99.80,0.29,-0.25,100.00,0.00,0.00,0.51
+P02,grey L80,0.7765,0.7765,0.7765,0.41105,0.38270,0.33520,0.01293,0.01179,0.01039,83.66,0.30,3.60,79.88,0.00,0.00,4.22
+P03,grey L60,0.5686,0.5686,0.5686,0.22300,0.19768,0.15440,0.01068,0.00730,0.00554,64.07,0.21,7.36,60.17,0.00,0.00,7.14
+P04,grey L40,0.3686,0.3686,0.3686,0.06550,0.08783,0.09634,0.00292,0.00266,0.00316,43.97,-3.75,-6.42,39.90,0.00,-0.00,8.05
+P05,grey L20,0.1882,0.1882,0.1882,0.02492,0.02666,0.02106,0.00206,0.00090,0.00115,24.52,-2.36,2.71,19.87,0.00,0.00,5.22
+P06,black,0.0,0.0,0.0,0.00453,0.00414,0.00413,0.00172,0.00049,0.00077,6.28,0.58,-0.42,0.00,0.00,0.00,3.81
+P07,"skin, light",0.9608,0.8,0.6902,0.40366,0.37767,0.32726,0.01156,0.00939,0.00828,83.17,-0.03,4.00,84.86,10.43,19.37,13.86
+P08,"skin, dark",0.451,0.302,0.2196,0.11350,0.04753,0.03126,0.00481,0.00156,0.00153,37.62,14.78,14.24,36.44,13.41,18.92,3.90
+P09,cyan,0.302,0.749,0.8,0.20193,0.29040,0.36996,0.00752,0.00837,0.01196,73.44,-4.00,-16.87,71.69,-28.02,-16.12,15.45
+P10,magenta,0.8,0.349,0.651,0.35619,0.11738,0.17030,0.01116,0.00357,0.00524,60.03,33.68,-1.70,54.80,54.42,-19.47,11.26
+P11,yellow,0.9216,0.851,0.349,0.49813,0.41953,0.11923,0.01183,0.00870,0.00308,86.00,-7.24,46.14,86.01,-8.70,63.40,5.00
+P12,red,0.8,0.302,0.251,0.25552,0.05576,0.02991,0.00753,0.00158,0.00142,46.54,33.38,28.15,50.12,49.60,34.17,6.88
+P13,green,0.349,0.6784,0.349,0.19310,0.24662,0.08760,0.00662,0.00573,0.00242,67.12,-17.46,29.46,63.94,-42.95,35.31,11.08
+P14,blue,0.2784,0.3804,0.749,0.02431,0.07244,0.18211,0.00222,0.00147,0.00397,40.71,3.99,-35.10,43.73,20.21,-52.41,6.09
+P15,dark blue,0.102,0.1608,0.3804,0.01310,0.02601,0.08810,0.00229,0.00116,0.00366,25.66,10.18,-32.09,18.66,14.95,-35.17,5.44
+P16,white (repeat),1.0,1.0,1.0,0.62453,0.61027,0.56916,0.01674,0.01486,0.01573,100.20,-0.29,0.25,100.00,0.00,0.00,0.51

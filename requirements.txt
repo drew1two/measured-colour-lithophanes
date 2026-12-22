@@ -1,0 +1,7 @@
+# Versions used for the figures in this repository (Python 3.13). cadquery is needed only to rebuild the card and the light box.
+numpy==2.5.5
+scipy==1.18.1
+pillow==13.0.0
+rawpy==0.28.0
+matplotlib==3.11.2
+cadquery==2.8.0

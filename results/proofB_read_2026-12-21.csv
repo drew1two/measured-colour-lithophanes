@@ -1,0 +1,37 @@
+# date: 2026-12-21
+# print: proof B (Snapmaker's generator, printed 13 Dec 2026), four hand-held photos and two of the empty hole, 21 Dec 2026 22:17 to 22:38
+# photos: ../results/proof/final/IMG_20261221_221705.dng ../results/proof/final/IMG_20261221_221950.dng ../results/proof/final/IMG_20261221_221955.dng ../results/proof/final/IMG_20261221_222000.dng
+# window photos: ../results/proof/final/IMG_20261221_223841.dng ../results/proof/final/IMG_20261221_223845.dng
+# method: hand-held, one camera setting, each photo read on its own
+# exposures_s: [0.001996484, 0.001996484, 0.001996484, 0.001996484]
+# iso: [48.0, 48.0, 48.0, 48.0]
+# window exposures_s: [0.001996484, 0.001996484]
+# window iso: [48.0, 48.0]
+# photo type: raw sensor values, camera bands, no white balance, sensor orientation; black level from the file's own tag [63.92, 63.92, 63.95, 63.95]; the file's lens-shading map is used
+# zero level from: the mask band outside the card (sides used: top, bottom, left, right) (share of the white patch's level, taken off in sensor units)
+# notes: 
+# layout: photo_proof.png, panel 100.0 x 100.0 mm
+# reference light: hand-held; 2 photo(s) of the bare window at the same camera setting, taken to be held the same way round over the box as the print photos (light thrown back into the box by the print, and the phone's tilt, not allowed for)
+# zero level (fraction of open, from the dark surround): [0.004655, 0.00435, 0.004937]
+# outline: found automatically: the edge of the picture (the rim outside it is lit); quarter turns 0; mirrored False
+# contrast (brightest patch P16 / darkest P06, luminance): 45.8
+# colour difference from target, CIEDE2000, against the print's own white patch: mean 13.74, 95th percentile 25.57, max 27.24
+# the two white patches differ by 1.4% in luminance
+# NOTE: the window photos differ in level by 4.1%: the light or the camera setting changed between them
+patch,name,target_sR,target_sG,target_sB,T_red,T_green,T_blue,noise_red,noise_green,noise_blue,L,a,b,target_L,target_a,target_b,dE00
+P01,white,1.0,1.0,1.0,0.39149,0.37053,0.32565,0.00732,0.00603,0.00601,99.73,0.05,0.13,100.00,0.00,0.00,0.21
+P02,grey L80,0.7765,0.7765,0.7765,0.31718,0.29447,0.25118,0.00600,0.00566,0.00505,91.27,0.17,1.81,79.88,0.00,0.00,7.65
+P03,grey L60,0.5686,0.5686,0.5686,0.05636,0.02986,0.01571,0.00192,0.00077,0.00076,36.20,8.10,14.87,60.17,0.00,0.00,27.24
+P04,grey L40,0.3686,0.3686,0.3686,0.02447,0.01622,0.00968,0.00143,0.00060,0.00064,25.69,3.17,8.68,39.90,0.00,-0.00,13.95
+P05,grey L20,0.1882,0.1882,0.1882,0.01872,0.00781,0.00546,0.00154,0.00054,0.00064,18.49,9.53,7.41,19.87,0.00,0.00,11.84
+P06,black,0.0,0.0,0.0,0.01549,0.00646,0.00433,0.00169,0.00055,0.00070,16.35,8.85,7.45,0.00,0.00,0.00,15.16
+P07,"skin, light",0.9608,0.8,0.6902,0.33972,0.32044,0.28058,0.00753,0.00631,0.00578,94.28,0.09,0.35,84.86,10.43,19.37,16.66
+P08,"skin, dark",0.451,0.302,0.2196,0.04073,0.02151,0.01086,0.00260,0.00078,0.00098,30.79,7.18,14.03,36.44,13.41,18.92,7.00
+P09,cyan,0.302,0.749,0.8,0.07837,0.11668,0.14404,0.00268,0.00228,0.00332,61.44,-3.90,-16.29,71.69,-28.02,-16.12,17.55
+P10,magenta,0.8,0.349,0.651,0.13645,0.03283,0.04015,0.00339,0.00072,0.00108,45.01,32.70,5.88,54.80,54.42,-19.47,17.18
+P11,yellow,0.9216,0.851,0.349,0.31039,0.24843,0.06688,0.00547,0.00378,0.00141,84.92,-6.05,45.62,86.01,-8.70,63.40,5.22
+P12,red,0.8,0.302,0.251,0.12202,0.02622,0.01193,0.00261,0.00057,0.00076,41.02,30.03,27.24,50.12,49.60,34.17,11.40
+P13,green,0.349,0.6784,0.349,0.03329,0.05438,0.02122,0.00178,0.00094,0.00086,42.28,-16.25,16.59,63.94,-42.95,35.31,24.22
+P14,blue,0.2784,0.3804,0.749,0.02615,0.02021,0.04124,0.00188,0.00063,0.00118,29.89,11.20,-18.59,43.73,20.21,-52.41,19.39
+P15,dark blue,0.102,0.1608,0.3804,0.01771,0.00765,0.00523,0.00199,0.00063,0.00087,18.09,8.88,7.41,18.66,14.95,-35.17,25.01
+P16,white (repeat),1.0,1.0,1.0,0.39549,0.37595,0.33160,0.00761,0.00622,0.00698,100.27,-0.05,-0.12,100.00,0.00,0.00,0.21

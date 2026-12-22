@@ -1,0 +1,6 @@
+# By the model (results/model_n04_2026-12-21.json), NOT measured: the generator's plan with dot-mixing (proof C) and without (--smooth, proof D, not printed)
+# colour difference (CIEDE2000) from the target: the 16 patches against the layout's values, and the photo area in squares as in proof_whole_picture_2026-12-21.csv
+# measured for comparison: proof C patches 6.40, 4 mm squares 4.82; proof B (Snapmaker's generator) patches 13.74, 4 mm squares 10.74
+plan,patches_dE00_mean,squares_1mm,squares_2mm,squares_4mm,squares_8mm,P01,P02,P03,P04,P05,P06,P07,P08,P09,P10,P11,P12,P13,P14,P15,P16
+dots,4.88,7.06,3.22,1.97,1.59,0.00,1.21,1.86,2.60,2.20,2.30,6.39,2.19,15.08,10.55,5.01,9.58,10.62,6.02,2.55,0.00
+smooth,6.53,5.56,4.52,4.04,3.63,0.00,4.37,7.30,8.00,4.83,1.83,13.65,3.97,15.11,10.57,4.78,7.67,10.62,7.27,4.44,0.00

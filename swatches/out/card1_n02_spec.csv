@@ -1,0 +1,97 @@
+card,cell,label,kind,stack_bed_up,Y,M,C,W,K_layers,K_pattern,K_arg,K_cover,height_mm,note
+card1,A1,HOLE,hole,-,0,0,0,0,0,,,0.0,0.0,open: the backlight itself; locator A1
+card1,A2,W2,white,W1 W2,0,0,0,3,0,,,0.0,0.26,white ladder
+card1,A3,W4,white,W1 W4,0,0,0,5,0,,,0.0,0.42,white ladder
+card1,A4,W6,white,W1 W6,0,0,0,7,0,,,0.0,0.58,white ladder
+card1,A5,W8,white,W1 W8,0,0,0,9,0,,,0.0,0.74,white ladder; the white base
+card1,A6,W10,white,W1 W10,0,0,0,11,0,,,0.0,0.9,white ladder
+card1,A7,W12,white,W1 W12,0,0,0,13,0,,,0.0,1.06,white ladder
+card1,A8,W15,white,W1 W15,0,0,0,16,0,,,0.0,1.3,white ladder
+card1,A9,W18,white,W1 W18,0,0,0,19,0,,,0.0,1.54,white ladder
+card1,A10,W22,white,W1 W22,0,0,0,23,0,,,0.0,1.86,white ladder
+card1,A11,W26,white,W1 W26,0,0,0,27,0,,,0.0,2.18,white ladder
+card1,A12,W31,white,W1 W31,0,0,0,32,0,,,0.0,2.58,white ladder
+card1,B1,Y1,ladder,W1 Y1 W8,1,0,0,9,0,,,0.0,0.82,Y ladder on the white base
+card1,B2,Y2,ladder,W1 Y2 W8,2,0,0,9,0,,,0.0,0.9,Y ladder on the white base
+card1,B3,Y3,ladder,W1 Y3 W8,3,0,0,9,0,,,0.0,0.98,Y ladder on the white base
+card1,B4,Y4,ladder,W1 Y4 W8,4,0,0,9,0,,,0.0,1.06,Y ladder on the white base
+card1,B5,Y5,ladder,W1 Y5 W8,5,0,0,9,0,,,0.0,1.14,Y ladder on the white base
+card1,B6,Y6,ladder,W1 Y6 W8,6,0,0,9,0,,,0.0,1.22,Y ladder on the white base
+card1,B7,Y7,ladder,W1 Y7 W8,7,0,0,9,0,,,0.0,1.3,Y ladder on the white base
+card1,B8,Y8,ladder,W1 Y8 W8,8,0,0,9,0,,,0.0,1.38,Y ladder on the white base
+card1,C1,M1,ladder,W1 M1 W8,0,1,0,9,0,,,0.0,0.82,M ladder on the white base
+card1,C2,M2,ladder,W1 M2 W8,0,2,0,9,0,,,0.0,0.9,M ladder on the white base
+card1,C3,M3,ladder,W1 M3 W8,0,3,0,9,0,,,0.0,0.98,M ladder on the white base
+card1,C4,M4,ladder,W1 M4 W8,0,4,0,9,0,,,0.0,1.06,M ladder on the white base
+card1,C5,M5,ladder,W1 M5 W8,0,5,0,9,0,,,0.0,1.14,M ladder on the white base
+card1,C6,M6,ladder,W1 M6 W8,0,6,0,9,0,,,0.0,1.22,M ladder on the white base
+card1,C7,M7,ladder,W1 M7 W8,0,7,0,9,0,,,0.0,1.3,M ladder on the white base
+card1,C8,M8,ladder,W1 M8 W8,0,8,0,9,0,,,0.0,1.38,M ladder on the white base
+card1,D1,C1,ladder,W1 C1 W8,0,0,1,9,0,,,0.0,0.82,C ladder on the white base
+card1,D2,C2,ladder,W1 C2 W8,0,0,2,9,0,,,0.0,0.9,C ladder on the white base
+card1,D3,C3,ladder,W1 C3 W8,0,0,3,9,0,,,0.0,0.98,C ladder on the white base
+card1,D4,C4,ladder,W1 C4 W8,0,0,4,9,0,,,0.0,1.06,C ladder on the white base
+card1,D5,C5,ladder,W1 C5 W8,0,0,5,9,0,,,0.0,1.14,C ladder on the white base
+card1,D6,C6,ladder,W1 C6 W8,0,0,6,9,0,,,0.0,1.22,C ladder on the white base
+card1,D7,C7,ladder,W1 C7 W8,0,0,7,9,0,,,0.0,1.3,C ladder on the white base
+card1,D8,C8,ladder,W1 C8 W8,0,0,8,9,0,,,0.0,1.38,C ladder on the white base
+card1,B9,W8b,white,W1 W8,0,0,0,9,0,,,0.0,0.74,"repeat of the white base, placed beside the tallest cell on purpose: shade check"
+card1,B10,W37,white,W1 W37,0,0,0,38,0,,,0.0,3.06,"white ladder, thickest"
+card1,B11,FOIL,ref,W1 W37,0,0,0,38,0,,,0.0,3.06,cover the back with kitchen foil: zero-light reference (lens flare)
+card1,B12,DARK,ref,W1 Y8 M8 C8 W13,8,8,8,14,0,,,0.0,3.06,darkest standard-kit stack at the tallest height
+card1,C9,T333b,triple,W1 Y3 M3 C3 W8,3,3,3,9,0,,,0.0,1.46,repeat of Y3 M3 C3 (position check)
+card1,C10,rT444,order,W1 C4 M4 Y4 W8,4,4,4,9,0,,,0.0,1.7,Y4 M4 C4 in reverse order
+card1,C11,nsM3,order,M3 W9,0,3,0,9,0,,,0.0,0.98,no white skin: magenta is the first layer
+card1,C12,HOLE,hole,-,0,0,0,0,0,,,0.0,0.0,open; locator C12
+card1,D9,bwM4,order,W9 M4,0,4,0,9,0,,,0.0,1.06,magenta BEHIND the white (faces the backlight)
+card1,D10,W8c,white,W1 W8,0,0,0,9,0,,,0.0,0.74,repeat of the white base (position check)
+card1,D11,Y2w3,white_x,W1 Y2 W3,2,0,0,4,0,,,0.0,0.5,colour on thin white (3 layers)
+card1,D12,Y5w3,white_x,W1 Y5 W3,5,0,0,4,0,,,0.0,0.74,colour on thin white (3 layers)
+card1,E1,Y1M1,pair,W1 Y1 M1 W8,1,1,0,9,0,,,0.0,0.9,pair: checks the model
+card1,E2,Y2M2,pair,W1 Y2 M2 W8,2,2,0,9,0,,,0.0,1.06,pair: checks the model
+card1,E3,Y4M4,pair,W1 Y4 M4 W8,4,4,0,9,0,,,0.0,1.38,pair: checks the model
+card1,E4,Y6M6,pair,W1 Y6 M6 W8,6,6,0,9,0,,,0.0,1.7,pair: checks the model
+card1,E5,Y1M4,pair,W1 Y1 M4 W8,1,4,0,9,0,,,0.0,1.14,pair: checks the model
+card1,E6,Y4M1,pair,W1 Y4 M1 W8,4,1,0,9,0,,,0.0,1.14,pair: checks the model
+card1,E7,Y2M6,pair,W1 Y2 M6 W8,2,6,0,9,0,,,0.0,1.38,pair: checks the model
+card1,E8,Y6M2,pair,W1 Y6 M2 W8,6,2,0,9,0,,,0.0,1.38,pair: checks the model
+card1,E9,Y1M1C1,triple,W1 Y1 M1 C1 W8,1,1,1,9,0,,,0.0,0.98,triple: checks the model
+card1,E10,Y2M2C2,triple,W1 Y2 M2 C2 W8,2,2,2,9,0,,,0.0,1.22,triple: checks the model
+card1,E11,Y3M3C3,triple,W1 Y3 M3 C3 W8,3,3,3,9,0,,,0.0,1.46,triple: checks the model
+card1,E12,Y4M4C4,triple,W1 Y4 M4 C4 W8,4,4,4,9,0,,,0.0,1.7,triple: checks the model
+card1,F1,Y1C1,pair,W1 Y1 C1 W8,1,0,1,9,0,,,0.0,0.9,pair: checks the model
+card1,F2,Y2C2,pair,W1 Y2 C2 W8,2,0,2,9,0,,,0.0,1.06,pair: checks the model
+card1,F3,Y4C4,pair,W1 Y4 C4 W8,4,0,4,9,0,,,0.0,1.38,pair: checks the model
+card1,F4,Y6C6,pair,W1 Y6 C6 W8,6,0,6,9,0,,,0.0,1.7,pair: checks the model
+card1,F5,Y1C4,pair,W1 Y1 C4 W8,1,0,4,9,0,,,0.0,1.14,pair: checks the model
+card1,F6,Y4C1,pair,W1 Y4 C1 W8,4,0,1,9,0,,,0.0,1.14,pair: checks the model
+card1,F7,Y2C6,pair,W1 Y2 C6 W8,2,0,6,9,0,,,0.0,1.38,pair: checks the model
+card1,F8,Y6C2,pair,W1 Y6 C2 W8,6,0,2,9,0,,,0.0,1.38,pair: checks the model
+card1,F9,Y6M6C6,triple,W1 Y6 M6 C6 W8,6,6,6,9,0,,,0.0,2.18,triple: checks the model
+card1,F10,Y8M8C8,triple,W1 Y8 M8 C8 W8,8,8,8,9,0,,,0.0,2.66,triple: checks the model
+card1,F11,Y4M1C1,triple,W1 Y4 M1 C1 W8,4,1,1,9,0,,,0.0,1.22,triple: checks the model
+card1,F12,Y1M4C1,triple,W1 Y1 M4 C1 W8,1,4,1,9,0,,,0.0,1.22,triple: checks the model
+card1,G1,M1C1,pair,W1 M1 C1 W8,0,1,1,9,0,,,0.0,0.9,pair: checks the model
+card1,G2,M2C2,pair,W1 M2 C2 W8,0,2,2,9,0,,,0.0,1.06,pair: checks the model
+card1,G3,M4C4,pair,W1 M4 C4 W8,0,4,4,9,0,,,0.0,1.38,pair: checks the model
+card1,G4,M6C6,pair,W1 M6 C6 W8,0,6,6,9,0,,,0.0,1.7,pair: checks the model
+card1,G5,M1C4,pair,W1 M1 C4 W8,0,1,4,9,0,,,0.0,1.14,pair: checks the model
+card1,G6,M4C1,pair,W1 M4 C1 W8,0,4,1,9,0,,,0.0,1.14,pair: checks the model
+card1,G7,M2C6,pair,W1 M2 C6 W8,0,2,6,9,0,,,0.0,1.38,pair: checks the model
+card1,G8,M6C2,pair,W1 M6 C2 W8,0,6,2,9,0,,,0.0,1.38,pair: checks the model
+card1,G9,Y1M1C4,triple,W1 Y1 M1 C4 W8,1,1,4,9,0,,,0.0,1.22,triple: checks the model
+card1,G10,Y6M2C2,triple,W1 Y6 M2 C2 W8,6,2,2,9,0,,,0.0,1.54,triple: checks the model
+card1,G11,Y2M6C2,triple,W1 Y2 M6 C2 W8,2,6,2,9,0,,,0.0,1.54,triple: checks the model
+card1,G12,Y2M2C6,triple,W1 Y2 M2 C6 W8,2,2,6,9,0,,,0.0,1.54,triple: checks the model
+card1,H1,HOLE,hole,-,0,0,0,0,0,,,0.0,0.0,open; locator H1
+card1,H2,M2w3,white_x,W1 M2 W3,0,2,0,4,0,,,0.0,0.5,colour on thin white (3 layers)
+card1,H3,M5w3,white_x,W1 M5 W3,0,5,0,4,0,,,0.0,0.74,colour on thin white (3 layers)
+card1,H4,C2w3,white_x,W1 C2 W3,0,0,2,4,0,,,0.0,0.5,colour on thin white (3 layers)
+card1,H5,C5w3,white_x,W1 C5 W3,0,0,5,4,0,,,0.0,0.74,colour on thin white (3 layers)
+card1,H6,Y2w20,white_x,W1 Y2 W20,2,0,0,21,0,,,0.0,1.86,colour on thick white (20 layers)
+card1,H7,Y5w20,white_x,W1 Y5 W20,5,0,0,21,0,,,0.0,2.1,colour on thick white (20 layers)
+card1,H8,M2w20,white_x,W1 M2 W20,0,2,0,21,0,,,0.0,1.86,colour on thick white (20 layers)
+card1,H9,M5w20,white_x,W1 M5 W20,0,5,0,21,0,,,0.0,2.1,colour on thick white (20 layers)
+card1,H10,C2w20,white_x,W1 C2 W20,0,0,2,21,0,,,0.0,1.86,colour on thick white (20 layers)
+card1,H11,C5w20,white_x,W1 C5 W20,0,0,5,21,0,,,0.0,2.1,colour on thick white (20 layers)
+card1,H12,HOLE,hole,-,0,0,0,0,0,,,0.0,0.0,open; locator H12

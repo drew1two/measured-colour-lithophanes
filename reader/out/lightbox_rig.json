@@ -1,0 +1,53 @@
+{
+ "ok": true,
+ "time": "1h 44m 23s",
+ "grams": 76.37,
+ "layers": 175,
+ "max_z": 35.05,
+ "tools_used": [
+  "T3"
+ ],
+ "head_changes": 0,
+ "pauses": 0,
+ "m600": 0,
+ "prime_tower_lines": 0,
+ "extrusion_bed_x": [
+  54.31,
+  216.69
+ ],
+ "extrusion_bed_y": [
+  1.0,
+  262.29
+ ],
+ "gcode_bytes": 3382489,
+ "head": 4,
+ "board_mm": [
+  156.0,
+  120.0
+ ],
+ "box_outside_mm": [
+  162.8,
+  126.8,
+  35.0
+ ],
+ "box_inside_mm": [
+  158.0,
+  122.0
+ ],
+ "diffuser_mm": [
+  157.2,
+  121.2,
+  0.6
+ ],
+ "lift_mm": 8.0,
+ "plug_notch_mm": [
+  20.0,
+  12.0
+ ],
+ "cradle_mm": [
+  140.0,
+  110.0,
+  8.0
+ ],
+ "pass": true
+}

@@ -1,0 +1,82 @@
+{
+ "ok": true,
+ "time": "57m 15s",
+ "grams": 49.44,
+ "layers": 40,
+ "max_z": 8.05,
+ "tools_used": [
+  "T0",
+  "T1",
+  "T2"
+ ],
+ "head_changes": 2,
+ "pauses": 0,
+ "m600": 0,
+ "prime_tower_lines": 0,
+ "extrusion_bed_x": [
+  52.21,
+  218.79
+ ],
+ "extrusion_bed_y": [
+  1.0,
+  201.29
+ ],
+ "gcode_bytes": 1661188,
+ "outside_mm": [
+  167.0,
+  131.0,
+  8.0
+ ],
+ "plate_mm": 4.0,
+ "window_mm": [
+  135.3,
+  93.3
+ ],
+ "fits_over_mm": [
+  163.8,
+  127.8
+ ],
+ "box_outside_mm": [
+  162.8,
+  126.8
+ ],
+ "print_mm": [
+  134.5,
+  92.5
+ ],
+ "mask_beyond_window_mm": [
+  15.8,
+  18.9
+ ],
+ "heads_in_order": [
+  "T0",
+  "T1",
+  "T2"
+ ],
+ "first_tool_in_file": "T0",
+ "filament_g_by_head": [
+  20.57,
+  13.33,
+  15.54,
+  0.0
+ ],
+ "sparse_infill_lines": 0,
+ "slabs": [
+  [
+   "cyan",
+   1,
+   1.8
+  ],
+  [
+   "magenta",
+   2,
+   1.2
+  ],
+  [
+   "yellow",
+   3,
+   1.0
+  ]
+ ],
+ "pass": true
+}
